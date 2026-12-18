@@ -24,7 +24,7 @@
     "@emotion/styled": "11.11.0",
     "@mui/icons-material": "5.14.18",
     "@mui/material": "5.14.18",
-    "@next/bundle-analyzer": "^12.3.4",
+    "@next/bundle-analyzer": "^16.5.3",
     "@next/eslint-plugin-next": "^12.3.4",
     "@reduxjs/toolkit": "^1.9.7",
     "@types/bcrypt": "^5.0.2",
